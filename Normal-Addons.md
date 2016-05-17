@@ -7,15 +7,45 @@ Ahri
 * Github:  
 
 Akali
+* Foro: 
+* Github:  
+
 Alistar
+* Foro: 
+* Github:  
+
 Amumu
+* Foro: 
+* Github:  
+
 Anivia
+* Foro: 
+* Github:  
+
 Annie
+* Foro: 
+* Github:  
+
 Ashe
+* Foro: 
+* Github:  
+
 AurelionSol
+* Foro: 
+* Github:  
+
 Azir
+* Foro: 
+* Github:  
+
 Bard
+* Foro: 
+* Github:  
+
 Blitzcrank
+* Foro: 
+* Github:  
+
 Brand
 Braum
 Caitlyn
